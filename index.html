@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<audio id="music" loop>
+    <source src="never-grow-up.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="confetti-canvas"></canvas>
+
+<div class="floating-hearts">🤍 ✨ 🤍 ✨ 🤍</div>
+
+<!-- ENVELOPE -->
+<section id="envelope-container">
+    <div class="instruction">Click the envelope 💌</div>
+    <img src="envelope.png" id="envelope" alt="envelope">
+</section>
+
+<!-- LETTER (PAGE FLIP) -->
+<section id="letter-wrapper">
+
+    <div id="page-flip">
+
+        <div id="page-front"></div>
+
+        <div id="page-back">
+
+            <h1>Happy Birthday 🤍</h1>
+
+            <div class="letter-content">
+                <div id="typed-letter"></div>
+
+                <div class="signature" id="signature">
+                    Love always,<br>
+                    Karla
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
